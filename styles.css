@@ -1,0 +1,61 @@
+/* Week 3 Styles */
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f7f3ea;
+  color: #222;
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  background-color: #6b3f2a;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+main {
+  padding: 20px;
+}
+
+h2 {
+  color: #6b3f2a;
+  font-family: Georgia, serif;
+}
+
+ul, ol {
+  background-color: white;
+  padding: 15px 25px;
+  border-radius: 8px;
+}
+
+
+#favorite {
+  background-color: #fff1d6;
+  border-left: 6px solid #d18b47;
+  padding: 15px;
+  border-radius: 8px;
+  margin-bottom: 15px;
+}
+
+a {
+  color: #1a5fb4;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+img {
+  border-radius: 10px;
+  border: 2px solid #6b3f2a;
+  margin-top: 10px;
+}
+
+footer {
+  text-align: center;
+  padding: 15px;
+  background-color: #eee;
+  margin-top: 20px;
+}
